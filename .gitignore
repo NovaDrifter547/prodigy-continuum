@@ -1,0 +1,18 @@
+﻿node_modules/
+src-tauri/target/
+backups/
+package-backup-*/
+src/oldprodigy/
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Automatic backup files
+*.backup-*
+*.before-*
+*.broken-backup

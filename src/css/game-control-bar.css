@@ -1,0 +1,95 @@
+﻿/* Project: Prodigy Continuum - in-game Control Bar */
+#continuum-game-control-launcher,
+#continuum-game-control-bar,
+#continuum-game-control-bar * {
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif !important;
+}
+
+#continuum-game-control-launcher {
+    position: fixed !important;
+    right: 18px !important;
+    bottom: 18px !important;
+    z-index: 2147483000 !important;
+    padding: 10px 14px !important;
+    border: 1px solid rgba(116, 175, 246, .4) !important;
+    border-radius: 11px !important;
+    background: rgba(9, 17, 29, .96) !important;
+    color: #e7f2ff !important;
+    box-shadow: 0 12px 38px rgba(0, 0, 0, .45) !important;
+    font-size: 12px !important;
+    font-weight: 700 !important;
+    line-height: 1.2 !important;
+    cursor: pointer !important;
+}
+
+#continuum-game-control-bar {
+    position: fixed !important;
+    right: 18px !important;
+    bottom: 64px !important;
+    z-index: 2147483001 !important;
+    display: flex !important;
+    align-items: center !important;
+    flex-wrap: wrap !important;
+    gap: 5px !important;
+    max-width: calc(100vw - 24px) !important;
+    padding: 8px !important;
+    border: 1px solid rgba(116, 175, 246, .3) !important;
+    border-radius: 13px !important;
+    background: rgba(9, 17, 29, .97) !important;
+    box-shadow: 0 18px 60px rgba(0, 0, 0, .5) !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+    transform: translateY(12px) !important;
+    transition: opacity .16s ease, transform .16s ease, visibility .16s ease !important;
+}
+
+#continuum-game-control-bar[hidden] {
+    display: none !important;
+}
+
+#continuum-game-control-bar.is-open {
+    opacity: 1 !important;
+    visibility: visible !important;
+    pointer-events: auto !important;
+    transform: translateY(0) !important;
+}
+
+#continuum-game-control-bar .continuum-game-label {
+    padding: 0 8px !important;
+    color: #8eacd0 !important;
+    font-size: 9px !important;
+    font-weight: 800 !important;
+    letter-spacing: .12em !important;
+}
+
+#continuum-game-control-bar button {
+    margin: 0 !important;
+    padding: 8px 10px !important;
+    border: 0 !important;
+    border-radius: 8px !important;
+    background: transparent !important;
+    color: #d7e7fa !important;
+    font-size: 11px !important;
+    font-weight: 650 !important;
+    line-height: 1.2 !important;
+    cursor: pointer !important;
+}
+
+#continuum-game-control-bar button:hover,
+#continuum-game-control-launcher:hover {
+    background: #193452 !important;
+}
+
+#continuum-game-control-bar button:focus-visible,
+#continuum-game-control-launcher:focus-visible {
+    outline: 2px solid #91c1ff !important;
+    outline-offset: 3px !important;
+}
+
+@media (max-width: 600px) {
+    #continuum-game-control-bar { right: 10px !important; bottom: 58px !important; }
+    #continuum-game-control-launcher { right: 10px !important; bottom: 10px !important; }
+    #continuum-game-control-bar .continuum-game-label { display: none !important; }
+}

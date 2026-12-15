@@ -1,0 +1,9 @@
+{
+  "name": "old-prodigy-desktop",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {},
+  "devDependencies": {
+    "@tauri-apps/cli": "2.13.1"
+  }
+}
